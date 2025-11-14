@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - AwesomeCo</title>
+    <link rel="stylesheet" href="stylesheets/style.css">
+  </head>
+  <body>
+    <div id="wrapper">
+      <header>
+        <h1>AwesomeCo</h1>
+      </header>
+      
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <main>
+        <h2>Contact</h2>
+        
+        <form method="post" action="https://itsd.cvtc.edu/web1/awesomeco.php">
+
+          <p>All fields with an asterisk (*) are required.</p>
+
+          <fieldset>
+            <legend>Personal Information</legend>
+            <label for="first_name">* First name</label>
+            <input required type="text" name="first_name" id="first_name">
+            <label for="last_name">* Last name</label>
+            <input required type="text" name="last_name" id="last_name">
+            <label for="email">* Email</label>
+            <input required type="email" name="email" id="email" placeholder="max@awesomeco.com">
+            <label for="reason">* Reason</label>
+            <select required id="reason" name="reason">
+              <option selected value="inquiry">General Question</option>
+              <option value="complaint">Complaint</option>
+              <option value="jobs">Job Inquiry</option>
+            </select>
+            <p>Are you already employed here?</p>
+            <input type="radio" id="employed_yes" name="employed" value="yes">
+            <label class="inline" for="employed_yes">Yes</label>
+            <input type="radio" id="employed_no" name="employed" value="no">
+            <label class="inline" for="employed_no">No</label>
+          </fieldset>
+          <fieldset>
+            <legend>Terms of Service</legend>
+            <input required type="checkbox" name="terms" id="terms" value="accepted">
+            <label class="inline" for="terms">
+              * I agree that submitting this form allows AwesomeCo to sell my ideas without compensating me.
+            </label>
+          </fieldset>
+          <label for="the_message">Message</label>
+          <textarea required id="the_message" name="the_message"></textarea>
+          <input type="submit" value="Send Message">
+        </form>
+
+        <section>
+          <p>
+            AwesomeCo Headquarters<br>
+            123 Fake Street<br>
+            Eau Claire WI, 54703
+          </p>
+          
+          <p>
+            Send email to us at 
+            <a href="mailto:info@awesomeco.com">info@awesomeco.com</a>
+          </p>
+          
+        </section>
+        
+      </main>
+      
+      <footer>
+        <small>Copyright &copy; AwesomeCo</small>
+      </footer>
+    </div>
+  </body>
+</html>
